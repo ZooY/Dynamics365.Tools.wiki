@@ -49,7 +49,7 @@ Step
 Message:    	        Update
 Primary Entity:         contact
 Filtering Attributes:   firstname, middlename, lastname
-Name:                   Npf.Plugins.StringTools.Format: Формирование ФИО при обновлении контакта
+Name:                   PZone.Plugins.StringTools.Format: Формирование ФИО при обновлении контакта
 Run in User's Context:  Calling User
 Execution Order:        10
 Stage:                  Pre-operation
