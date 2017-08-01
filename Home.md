@@ -1,5 +1,5 @@
 * [[FetchXML Tools]]
-  * Workflow
+  * [Workflow](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#workflow)
     * [Average](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#average)
     * [Median](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#median)
     * [Sum](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#sum)
