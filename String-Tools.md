@@ -11,17 +11,28 @@
 Настройка плагина производиться с помощью строки в формате JSON, определяемой при регистрации плагина. Строка имеет следующий формат:
 ```
 {
-    Attribute: "attribute_name",
-    Format: "format_string",
-    Args: [
-        "attribute1",
-        "attribute2",
-        ...
-        "attributeN"
-    ]
+    attribute1_name: {
+        Format: "format_string",
+        Args: [
+            "attribute1",
+            "attribute2",
+            ...
+            "attributeN"
+        ]
+    },
+    ...
+    attributeN_name: {
+        Format: "format_string",
+        Args: [
+            "attribute1",
+            "attribute2",
+            ...
+            "attributeN"
+        ]
+    }
 }
 ```
-* **Attribute** Определяет строковый атрибут, значение которого будет формироваться.
+* **attribute1_name .. attributeN_name** Определяет имя атрибута строкового типа, значение которого будет формироваться.
 * **Format** Строка формата. Для вставки аргументов используются паттерны `{x}`, где x - порядковый номер атрибута. Нумерация начинается с 0. Пример строки формата: `Code: {0}`. Другой пример: `{0} {1} {2}`.
 * **Args** Содержит дочерние элементы, которые определяют аргументы формата, подставляемые в паттерны `{x}`. Порядок расположения дочерних элементов определяет порядок их подстановки в строку формата. Так, первый элемент будет подставлен вместо паттерна `{0}`, второй - вместо `{1}` и т. д.
 
@@ -35,13 +46,14 @@ Run in User's Context:  Calling User
 Execution Order:        10
 Stage:                  Pre-operation
 Unsecure Configuration: {
-                            Attribute: "fullname",
-                            Format: "{0} {1} {2}",
-                            Args: [
-                                "lastname",
-                                "firstname",
-                                "middlename",
-                            ]
+                            fullname: {
+                                Format: "{0} {1} {2}",
+                                Args: [
+                                    "lastname",
+                                    "firstname",
+                                    "middlename",
+                                ]
+                            }
                         }
 
 Step
@@ -53,13 +65,14 @@ Run in User's Context:  Calling User
 Execution Order:        10
 Stage:                  Pre-operation
 Unsecure Configuration: {
-                            Attribute: "fullname",
-                            Format: "{0} {1} {2}",
-                            Args: [
-                                "lastname",
-                                "firstname",
-                                "middlename",
-                            ]
+                            fullname: {
+                                Format: "{0} {1} {2}",
+                                Args: [
+                                    "lastname",
+                                    "firstname",
+                                    "middlename",
+                                ]
+                            }
                         }
     Image
     Image Type: Pre Image
