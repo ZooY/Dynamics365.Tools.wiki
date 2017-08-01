@@ -8,23 +8,22 @@
 
 Плагин позволяет установить значение строкового атрибута в соответствии со строкой формата на основе вычисляемых значений.
 
-Настройка плагина производиться с помощью XML-строки, определяемой при регистрации плагина. XML-строка имеет следующий формат:
+Настройка плагина производиться с помощью строки в формате JSON, определяемой при регистрации плагина. Строка имеет следующий формат:
 ```
-<Config>
-    <Attribute>attribute_name</Attribute>
-    <Format>format_string</Format>
-    <Args>
-        <Attribute>attribute1</Attribute>
-        <Attribute>attribute2</Attribute>
+{
+    Attribute: "attribute_name",
+    Format: "format_string",
+    Args: [
+        "attribute1",
+        "attribute2",
         ...
-        <Attribute>attributeN</Attribute>
-    </Args>
-</Config>
+        "attributeN"
+    ]
+}
 ```
-* **Config/Attribute** Определяет строковый атрибут, значение которого будет формироваться.
-* **Config/Format** Строка формата. Для вставки аргументов используются паттерны `{x}`, где x - порядковый номер атрибута. Нумерация начинается с 0. Пример строки формата: `Code: {0}`. Другой пример: `{0} {1} {2}`.
-* **Config/Args** Содержит дочерние элементы, которые определяют аргументы формата, подставляемые в паттерны `{x}`. Порядок расположения дочерних элементов определяет порядок их подстановки в строку формата. Так, первый элемент будет подставлен вместо паттерна `{0}`, второй - вместо `{1}` и т. д.
-* **Config/Args/Attribute** Описывает аргумент строки формата, представляющий собой значение указанного атрибута сущности. Например, описание следующего вида `<Attribute>lastname</Attribute>` говорит о том, что в качестве аргумента, необходимо подставить значение атрибута `lastname`.
+* **Attribute** Определяет строковый атрибут, значение которого будет формироваться.
+* **Format** Строка формата. Для вставки аргументов используются паттерны `{x}`, где x - порядковый номер атрибута. Нумерация начинается с 0. Пример строки формата: `Code: {0}`. Другой пример: `{0} {1} {2}`.
+* **Args** Содержит дочерние элементы, которые определяют аргументы формата, подставляемые в паттерны `{x}`. Порядок расположения дочерних элементов определяет порядок их подстановки в строку формата. Так, первый элемент будет подставлен вместо паттерна `{0}`, второй - вместо `{1}` и т. д.
 
 Пример настройки для формирования ФИО контакта:
 ```
@@ -35,15 +34,15 @@ Name:                   PZone.StringTools.Plugins.Format: Формировани
 Run in User's Context:  Calling User
 Execution Order:        10
 Stage:                  Pre-operation
-Unsecure Configuration: <Config>
-                            <Attribute>fullname</Attribute>
-                            <Format>{0} {1} {2}</Format>
-                            <Args>
-                                <Attribute>lastname</Attribute>
-                                <Attribute>firstname</Attribute>
-                                <Attribute>middlename</Attribute>
-                            </Args>
-                        </Config>
+Unsecure Configuration: {
+                            Attribute: "fullname",
+                            Format: "{0} {1} {2}",
+                            Args: [
+                                "lastname",
+                                "firstname",
+                                "middlename",
+                            ]
+                        }
 
 Step
 Message:    	        Update
@@ -53,15 +52,15 @@ Name:                   PZone.Plugins.StringTools.Format: Формировани
 Run in User's Context:  Calling User
 Execution Order:        10
 Stage:                  Pre-operation
-Unsecure Configuration: <Config>
-                            <Attribute>fullname</Attribute>
-                            <Format>{0} {1} {2}</Format>
-                            <Args>
-                                <Attribute>lastname</Attribute>
-                                <Attribute>firstname</Attribute>
-                                <Attribute>middlename</Attribute>
-                            </Args>
-                        </Config>
+Unsecure Configuration: {
+                            Attribute: "fullname",
+                            Format: "{0} {1} {2}",
+                            Args: [
+                                "lastname",
+                                "firstname",
+                                "middlename",
+                            ]
+                        }
     Image
     Image Type: Pre Image
     Name:       Image
