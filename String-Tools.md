@@ -80,3 +80,51 @@ Unsecure Configuration: {
     Alias:      Image
     Parameters: firstname, middlename, lastname
 ```
+### ToFirstTitleCase
+
+Перевод первой буквы строки в верхний регистр.
+
+Настройка:
+```
+Step
+Message:    	        Create
+Primary Entity:         <<entity_logical_name>>
+Name:                   PZone.StringTools.Plugins.ToTitleCase: <<description>>
+Run in User's Context:  Calling User
+Execution Order:        10
+Description:            <<description>>
+Stage:                  Pre-operation
+Unsecure Configuration: [
+                            "attribute_logical_name1",
+                            "attribute_logical_name2",
+                            ...
+                            "attribute_logical_nameN"
+                        ]
+```
+Функционал может быть применен к одному или более атрибутов. attribute_logical_nameX - название атрибута, для которого будет применен функционал.
+
+> Функционал работает только для строковых атрибутов. В случае использования атрибута другого типа будет выдано исключение.
+
+### ToLowerCase
+
+Перевод всех букв строки в нижний регистр.
+
+```
+Step
+Message:    	        Create
+Primary Entity:         <<entity_logical_name>>
+Name:                   PZone.StringTools.Plugins.ToTitleCase: <<description>>
+Run in User's Context:  Calling User
+Execution Order:        10
+Description:            <<description>>
+Stage:                  Pre-operation
+Unsecure Configuration: [
+                            "attribute_logical_name1",
+                            "attribute_logical_name2",
+                            ...
+                            "attribute_logical_nameN"
+                        ]
+```
+Функционал может быть применен к одному или более атрибутов. attribute_logical_nameX - название атрибута, для которого будет применен функционал.
+
+> Функционал работает только для строковых атрибутов. В случае использования атрибута другого типа будет выдано исключение.
