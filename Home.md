@@ -1,3 +1,6 @@
+* [[Email Tools]]
+  * [Plug-ins](https://github.com/ZooY/Dynamics365.Tools/wiki/Email-Tools#plug-ins)
+    * [Send E-mail Pre-Processing](https://github.com/ZooY/Dynamics365.Tools/wiki/Email-Tools#send-e-mail-pre-processing)
 * [[FetchXML Tools]]
   * [Workflow](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#workflow)
     * [Average](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#average)
