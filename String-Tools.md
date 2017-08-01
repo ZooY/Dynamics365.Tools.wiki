@@ -89,7 +89,7 @@ Unsecure Configuration: {
 Step
 Message:    	        Create
 Primary Entity:         <<entity_logical_name>>
-Name:                   PZone.StringTools.Plugins.ToTitleCase: <<description>>
+Name:                   PZone.StringTools.Plugins.ToFirstTitleCase: <<description>>
 Run in User's Context:  Calling User
 Execution Order:        10
 Description:            <<description>>
@@ -113,7 +113,55 @@ Unsecure Configuration: [
 Step
 Message:    	        Create
 Primary Entity:         <<entity_logical_name>>
+Name:                   PZone.StringTools.Plugins.ToLowerCase: <<description>>
+Run in User's Context:  Calling User
+Execution Order:        10
+Description:            <<description>>
+Stage:                  Pre-operation
+Unsecure Configuration: [
+                            "attribute_logical_name1",
+                            "attribute_logical_name2",
+                            ...
+                            "attribute_logical_nameN"
+                        ]
+```
+Функционал может быть применен к одному или более атрибутов. attribute_logical_nameX - название атрибута, для которого будет применен функционал.
+
+> Функционал работает только для строковых атрибутов. В случае использования атрибута другого типа будет выдано исключение.
+
+### ToTitleCase
+
+Перевод первых букв всех слов строки в верхний регистр.
+
+```
+Step
+Message:    	        Create
+Primary Entity:         <<entity_logical_name>>
 Name:                   PZone.StringTools.Plugins.ToTitleCase: <<description>>
+Run in User's Context:  Calling User
+Execution Order:        10
+Description:            <<description>>
+Stage:                  Pre-operation
+Unsecure Configuration: [
+                            "attribute_logical_name1",
+                            "attribute_logical_name2",
+                            ...
+                            "attribute_logical_nameN"
+                        ]
+```
+Функционал может быть применен к одному или более атрибутов. attribute_logical_nameX - название атрибута, для которого будет применен функционал.
+
+> Функционал работает только для строковых атрибутов. В случае использования атрибута другого типа будет выдано исключение.
+
+### ToUpperCase
+
+Перевод всех букв строки в верхний регистр.
+
+```
+Step
+Message:    	        Create
+Primary Entity:         <<entity_logical_name>>
+Name:                   PZone.StringTools.Plugins.ToUpperCase: <<description>>
 Run in User's Context:  Calling User
 Execution Order:        10
 Description:            <<description>>
