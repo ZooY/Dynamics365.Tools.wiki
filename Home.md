@@ -1,6 +1,9 @@
 * [[FetchXML Tools]]
   * Workflow
-    * Average
+    * [Average](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#average)
+    * [Median](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#median)
+    * [Sum](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#sum)
+    * [Value](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#value)
 * [[String Tools]]
   * [Plug-ins](https://github.com/ZooY/Dynamics365.Tools/wiki/String-Tools#plug-ins)
     * [Format](https://github.com/ZooY/Dynamics365.Tools/wiki/String-Tools#format)
