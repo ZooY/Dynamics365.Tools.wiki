@@ -1,7 +1,7 @@
 Набор компонентов для отладки Workflow.
 
 * Workflow
-* * [Throw Excaption](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#throw-excaption)
+  * [Throw Excaption](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#throw-excaption)
 
 # Workflow
 
