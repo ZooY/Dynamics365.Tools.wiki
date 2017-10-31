@@ -1,9 +1,9 @@
 Набор компонентов, позволяющих оперировать данными, используя запросы FetchXML.
 
 * Workflow
-  * [Average](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#average)
-  * [Median](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#median)
-  * [Sum](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#sum)
+  * [Average](#average)
+  * [Median](#median)
+  * [Sum](#sum)
   * [Value](#value)
 
 # Workflow
