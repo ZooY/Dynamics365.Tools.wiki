@@ -1,7 +1,20 @@
 Набор компонентов для работы с данными типа дата/время.
 
 * Workflow
-  * [Throw Excaption](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#throw-excaption)
+  * [Add Days](#add-days)
+  * [Add Hours](#add-hours)
+  * [Add Milliseconds](#add-milliseconds)
+  * [Add Minutes](#add-minutes)
+  * [Add Months](#add-months)
+  * [Add Seconds](#add-seconds)
+  * [Add Years](#add-years)
+  * [Age](#age)
+  * [Create](#create)
+  * [Diff](#diff)
+  * [Format](#format)
+  * [Now](#now)
+  * [Parse](#parse)
+  * [Parts](#parts)
 
 # Workflow
 
