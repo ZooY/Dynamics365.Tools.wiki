@@ -1,3 +1,12 @@
+Набор компонентов для обработки строк.
+
+* Plug-ins
+  * [Format](#format)
+  * [ToFirstTitleCase](#tofirsttitlecase)
+  * [ToLowerCase](#tolowercase)
+  * [ToTitleCase](#totitlecase)
+  * [ToUpperCase](#touppercase)
+
 # Plug-ins
 
 ## Format
