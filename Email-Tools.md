@@ -1,8 +1,11 @@
-# E-mail Tools
+Набор компонентов для работы с сообщениями электронной почты.
 
-## Plug-ins
+* Plug-ins
+  * [Send E-mail Pre-Processing](https://github.com/ZooY/Dynamics365.Tools/wiki/Email-Tools#send-e-mail-pre-processing)
 
-### Send E-mail Pre-Processing
+# Plug-ins
+
+## Send E-mail Pre-Processing
 
 Предварительная обработка события отправки электронного письма с помощью действий.
 
