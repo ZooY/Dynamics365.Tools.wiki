@@ -1,26 +1,32 @@
-# FetchXML Tools
+Набор компонентов, позволяющих оперировать данными, используя запросы FetchXML.
 
-## Workflow
+* Workflow
+  * [Average](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#average)
+  * [Median](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#median)
+  * [Sum](https://github.com/ZooY/Dynamics365.Tools/wiki/FetchXML-Tools#sum)
+  * [Value](#value)
 
-### Average
+# Workflow
+
+## Average
 
 Вычисление среднего арифметического числовых значений, возвращаемых запросом FetchXML.
 
 > Для расчета используются только атрибуты с типами Decimal, Double, Int, Money.
 
-### Median
+## Median
 
 Вычисление медианы ряда числовых значений, возвращаемых запросом FetchXML.
 
 > Для расчета используются только атрибуты с типами Decimal, Double, Int, Money.
 
-### Sum
+## Sum
 
 Вычисление суммы ряда числовых значений, возвращаемых запросом FetchXML.
 
 > Для расчета используются только атрибуты с типами Decimal, Double, Int, Money.
 
-### Value
+## Value
 
 Получение значения атрибута, возвращаемого запросом FetchXML.
 
