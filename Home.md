@@ -1,3 +1,23 @@
+* [[Date Tools]]
+  * [Workflow](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#workflow)
+    * [Add Days](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-days)
+    * [Add Hours](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-hours)
+    * [Add Milliseconds](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-milliseconds)
+    * [Add Minutes](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-minutes)
+    * [Add Months](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-months)
+    * [Add Seconds](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-seconds)
+    * [Add Years](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#add-years)
+    * [Age](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#age)
+    * [Create](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#create)
+    * [Diff](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#diff)
+    * [Format](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#format)
+    * [Now](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#now)
+    * [Parse](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#parse)
+    * [Parts](https://github.com/ZooY/Dynamics365.Tools/wiki/Date-Tools#parts)
+* [[Debug Tools]]
+  * [Workflow](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#workflow)
+    * [Throw Excaption](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#throw-excaption)
+    * [Get Shared Variable](https://github.com/ZooY/Dynamics365.Tools/wiki/Debug-Tools#get-shared-variable)
 * [[Email Tools]]
   * [Plug-ins](https://github.com/ZooY/Dynamics365.Tools/wiki/Email-Tools#plug-ins)
     * [Send E-mail Pre-Processing](https://github.com/ZooY/Dynamics365.Tools/wiki/Email-Tools#send-e-mail-pre-processing)
