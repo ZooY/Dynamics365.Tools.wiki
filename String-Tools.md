@@ -1,12 +1,12 @@
 Набор компонентов для обработки строк.
 
-* Plug-ins
+* [Plug-ins](#plug-ins)
   * [Format](#format)
   * [ToFirstTitleCase](#tofirsttitlecase)
   * [ToLowerCase](#tolowercase)
   * [ToTitleCase](#totitlecase)
   * [ToUpperCase](#touppercase)
-* Workflow
+* [Workflow](#workflow)
   * [Characters](#characters)
   * [Jaro Distance](#jaro-distance)
   * [Jaro-Winkler Distance](#jaro-winkler-distance)
