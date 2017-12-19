@@ -6,6 +6,18 @@
   * [ToLowerCase](#tolowercase)
   * [ToTitleCase](#totitlecase)
   * [ToUpperCase](#touppercase)
+* Workflow
+  * [Characters](#characters)
+  * [Jaro Distance](#jaro-distance)
+  * [Jaro-Winkler Distance](#jaro-winkler-distance)
+  * [Replace](#replace)
+  * [Strings](#strings)
+  * [Substring](#substring)
+  * [To First Title Case](#to-first-title-case)
+  * [To Lower Case](#to-lower-case)
+  * [To Title Case](#to-title-case)
+  * [To Upper Case](#to-upper-case)
+  * [Trim](#trim)
 
 # Plug-ins
 
