@@ -19,7 +19,7 @@ Installation:
 
 Example:
 
-`
+```
 var icons = new PZone.UI.Forms.Icons(
     { 
         shape: 'circle', count: 6, background: "#f472d0 url('data:image/png;base64,iVBORw0KGg...VORK5CYII=')", 
@@ -38,7 +38,7 @@ icons.add({
     action: { entityName: 'new_entity', id: 'FC279F90-ED02-4FB8-88AF-65E8B2031C7F' },
     background: "url('" + Xrm.Page.context.prependOrgName('/WebResources/new_/ui/image.png') + "')"
 });
-`
+```
 
 ## Tabs
 
