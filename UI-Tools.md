@@ -1,6 +1,7 @@
 User interface components.
 
 * [Web](#web)
+  * [Icons](#icons)
   * [Tabs](#tabs)
 
 # Web
@@ -38,6 +39,23 @@ icons.add({
     action: { entityName: 'new_entity', id: 'FC279F90-ED02-4FB8-88AF-65E8B2031C7F' },
     background: "url('" + Xrm.Page.context.prependOrgName('/WebResources/new_/ui/image.png') + "')"
 });
+```
+
+Icon Object:
+
+```
+iconInfo {
+    shape : string, // circle | square
+    tooltip : string,
+    count : int,
+    background : string,
+    border : string,
+    action : {
+        entityName : string,
+        id : string
+    },
+    content : string
+}
 ```
 
 ## Tabs
