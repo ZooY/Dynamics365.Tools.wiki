@@ -10,7 +10,7 @@ User interface components.
 
 Library for creating icons in the form header.
 
-![](https://github.com/ZooY/Dynamics365.Tools/blob/develop/docs/Icons.png)
+![](https://github.com/ZooY/Dynamics365.Tools/blob/develop/Docs/Icons.png)
 
 Installation:
 1. Open form editor.
