@@ -31,7 +31,7 @@
        attribute1: object,
        ...
        attributeN: object 
-    },
+    }
 }
 ```
 
