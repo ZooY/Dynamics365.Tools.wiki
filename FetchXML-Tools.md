@@ -14,6 +14,25 @@
 
 > Для расчета используются только атрибуты с типами Decimal, Double, Int, Money.
 
+## Entity as JSON
+
+Получение сущности в виде строки в формате JSON.
+
+`{
+    LogicalName: string,
+    Id: string,
+    Attributes: {
+       attribute1: object,
+       ...
+       attributeN: object 
+    },
+    FormattedValues: {
+       attribute1: object,
+       ...
+       attributeN: object 
+    },
+}`
+
 ## Median
 
 Вычисление медианы ряда числовых значений, возвращаемых запросом FetchXML.
