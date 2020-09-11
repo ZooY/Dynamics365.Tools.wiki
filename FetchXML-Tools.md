@@ -2,7 +2,7 @@
 
 * Workflow
   * [Average](#average)
-  * [Entity as JSON](#average)
+  * [Entity as JSON](#entity-as-json)
   * [Median](#median)
   * [Sum](#sum)
   * [Value](#value)
