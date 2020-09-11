@@ -18,7 +18,8 @@
 
 Получение сущности в виде строки в формате JSON.
 
-`{
+`
+    {
     LogicalName: string,
     Id: string,
     Attributes: {
@@ -31,7 +32,7 @@
        ...
        attributeN: object 
     },
-}`
+    }`
 
 ## Median
 
